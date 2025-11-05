@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Simulador de Urna Eletrônica Case01", "Simulador de Urna Eletrônica Case01.csproj", "{7FA34523-5A72-467B-B3CC-5E6070AF2B42}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7FA34523-5A72-467B-B3CC-5E6070AF2B42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FA34523-5A72-467B-B3CC-5E6070AF2B42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FA34523-5A72-467B-B3CC-5E6070AF2B42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FA34523-5A72-467B-B3CC-5E6070AF2B42}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {226ACB76-82C4-46A0-AE54-49EF255247C0}
+	EndGlobalSection
+EndGlobal
